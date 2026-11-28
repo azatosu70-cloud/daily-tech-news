@@ -1,0 +1,48 @@
+{
+  "date": "2026-11-29",
+  "source_title": "Audible removes download option for purchased audiobooks",
+  "source_url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+  "term": "ライセンス",
+  "labels": {
+    "category": "ネットサービス・SNS",
+    "hook_type": "身近な損得",
+    "mode": "exploit"
+  },
+  "post_text": "Audibleで「購入」したオーディオブックが、突然ダウンロードできなくなった。ホームページには「永久に自分のもの」と書いてあるのに、機能が消えた。\n\n📝 ライセンス…「買った」つもりが実は「使う権利を買っただけ」。電子書籍・音楽も同様で、企業の都合で機能が変わることがある。",
+  "video": {
+    "scenes": [
+      {
+        "kind": "hook",
+        "text": "「永久に自分のもの」\nなのに\nダウンロードが消えた",
+        "narration": "Audibleで買った本のダウンロードが突然できなくなった。",
+        "reading": "オーディブルで買った本のダウンロードが突然できなくなった。"
+      },
+      {
+        "kind": "news",
+        "text": "Audibleが\nダウンロードを\nサイトから削除",
+        "narration": "Amazonの「Audible」が2026年8月、ダウンロード機能を削除した。",
+        "reading": "アマゾンの「オーディブル」が2026年8月、ダウンロード機能を削除した。"
+      },
+      {
+        "kind": "news",
+        "text": "「所有」できると\n書いてある\nのに…",
+        "narration": "「永久に所有できる」とあるが、実は使用権を買っただけだった。"
+      },
+      {
+        "kind": "term",
+        "text": "使用する権利\n≠所有権",
+        "narration": "デジタルで「買った」ものの多くは、使用権を買っただけ。"
+      },
+      {
+        "kind": "tip",
+        "text": "今のうちに\nダウンロードを\nしておこう",
+        "narration": "使っているコンテンツは今のうちに保存しておくのが安心。"
+      },
+      {
+        "kind": "outro",
+        "text": "毎日ひとつ、\nITがわかるようになる",
+        "narration": "毎日ひとつ、ITがわかるようになる。フォローしてね。"
+      }
+    ]
+  }
+}
