@@ -338,9 +338,9 @@
       "shares": 0,
       "total_interactions": 0,
       "ig_reels_avg_watch_time": 4099,
-      "age_hours": 143,
+      "age_hours": 157,
       "final": false,
-      "fetched_at": "2026-11-30T11:21:47+00:00"
+      "fetched_at": "2026-12-01T01:32:35+00:00"
     },
     "x": {
       "impressions": 0,
@@ -364,9 +364,9 @@
       "shares": 0,
       "total_interactions": 0,
       "ig_reels_avg_watch_time": 4873,
-      "age_hours": 106,
+      "age_hours": 120,
       "final": false,
-      "fetched_at": "2026-11-30T11:21:45+00:00"
+      "fetched_at": "2026-12-01T01:32:34+00:00"
     },
     "x": {
       "impressions": 0,
@@ -390,9 +390,9 @@
       "shares": 0,
       "total_interactions": 0,
       "ig_reels_avg_watch_time": 3599,
-      "age_hours": 75,
+      "age_hours": 89,
       "final": false,
-      "fetched_at": "2026-11-30T11:21:44+00:00"
+      "fetched_at": "2026-12-01T01:32:32+00:00"
     },
     "x": {
       "impressions": 0,
@@ -416,9 +416,9 @@
       "shares": 0,
       "total_interactions": 1,
       "ig_reels_avg_watch_time": 12195,
-      "age_hours": 58,
+      "age_hours": 72,
       "final": false,
-      "fetched_at": "2026-11-30T11:21:42+00:00"
+      "fetched_at": "2026-12-01T01:32:31+00:00"
     },
     "x": {
       "impressions": 0,
@@ -442,9 +442,9 @@
       "shares": 0,
       "total_interactions": 0,
       "ig_reels_avg_watch_time": 5566,
-      "age_hours": 33,
+      "age_hours": 47,
       "final": false,
-      "fetched_at": "2026-11-30T11:21:41+00:00"
+      "fetched_at": "2026-12-01T01:32:30+00:00"
     }
   },
   "2026-11-30": {
@@ -452,15 +452,31 @@
       "permalink": "https://www.instagram.com/reel/DgWUINkBisc/",
       "likes": 0,
       "comments": 0,
-      "views": 99,
-      "reach": 91,
+      "views": 110,
+      "reach": 100,
       "saved": 1,
       "shares": 0,
       "total_interactions": 1,
-      "ig_reels_avg_watch_time": 2571,
-      "age_hours": 9,
+      "ig_reels_avg_watch_time": 2871,
+      "age_hours": 23,
       "final": false,
-      "fetched_at": "2026-11-30T11:21:39+00:00"
+      "fetched_at": "2026-12-01T01:32:29+00:00"
+    }
+  },
+  "2026-12-01": {
+    "ig": {
+      "permalink": "https://www.instagram.com/reel/DgYzj97uFn5/",
+      "likes": 0,
+      "comments": 0,
+      "views": 0,
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 0,
+      "age_hours": 0,
+      "final": false,
+      "fetched_at": "2026-12-01T01:32:26+00:00"
     }
   }
 }
