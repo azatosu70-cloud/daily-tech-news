@@ -366,7 +366,7 @@
       "ig_reels_avg_watch_time": 4873,
       "age_hours": 143,
       "final": false,
-      "fetched_at": "2026-12-02T00:37:30+00:00"
+      "fetched_at": "2026-12-02T00:38:37+00:00"
     },
     "x": {
       "impressions": 0,
@@ -392,7 +392,7 @@
       "ig_reels_avg_watch_time": 3599,
       "age_hours": 112,
       "final": false,
-      "fetched_at": "2026-12-02T00:37:28+00:00"
+      "fetched_at": "2026-12-02T00:38:35+00:00"
     },
     "x": {
       "impressions": 0,
@@ -418,7 +418,7 @@
       "ig_reels_avg_watch_time": 12195,
       "age_hours": 95,
       "final": false,
-      "fetched_at": "2026-12-02T00:37:27+00:00"
+      "fetched_at": "2026-12-02T00:38:33+00:00"
     },
     "x": {
       "impressions": 0,
@@ -444,7 +444,7 @@
       "ig_reels_avg_watch_time": 5566,
       "age_hours": 70,
       "final": false,
-      "fetched_at": "2026-12-02T00:37:26+00:00"
+      "fetched_at": "2026-12-02T00:38:30+00:00"
     },
     "x": {
       "impressions": 0,
@@ -470,7 +470,7 @@
       "ig_reels_avg_watch_time": 2871,
       "age_hours": 46,
       "final": false,
-      "fetched_at": "2026-12-02T00:37:25+00:00"
+      "fetched_at": "2026-12-02T00:38:28+00:00"
     }
   },
   "2026-12-01": {
@@ -483,10 +483,10 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 4710,
+      "ig_reels_avg_watch_time": 4567,
       "age_hours": 23,
       "final": false,
-      "fetched_at": "2026-12-02T00:37:21+00:00"
+      "fetched_at": "2026-12-02T00:38:25+00:00"
     }
   },
   "2026-12-02": {
@@ -502,7 +502,7 @@
       "ig_reels_avg_watch_time": 0,
       "age_hours": 0,
       "final": false,
-      "fetched_at": "2026-12-02T00:37:20+00:00"
+      "fetched_at": "2026-12-02T00:38:24+00:00"
     }
   }
 }
