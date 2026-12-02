@@ -364,9 +364,9 @@
       "shares": 0,
       "total_interactions": 0,
       "ig_reels_avg_watch_time": 4873,
-      "age_hours": 134,
+      "age_hours": 143,
       "final": false,
-      "fetched_at": "2026-12-01T15:30:15+00:00"
+      "fetched_at": "2026-12-02T00:37:30+00:00"
     },
     "x": {
       "impressions": 0,
@@ -390,9 +390,9 @@
       "shares": 0,
       "total_interactions": 0,
       "ig_reels_avg_watch_time": 3599,
-      "age_hours": 103,
+      "age_hours": 112,
       "final": false,
-      "fetched_at": "2026-12-01T15:30:14+00:00"
+      "fetched_at": "2026-12-02T00:37:28+00:00"
     },
     "x": {
       "impressions": 0,
@@ -416,9 +416,9 @@
       "shares": 0,
       "total_interactions": 1,
       "ig_reels_avg_watch_time": 12195,
-      "age_hours": 86,
+      "age_hours": 95,
       "final": false,
-      "fetched_at": "2026-12-01T15:30:12+00:00"
+      "fetched_at": "2026-12-02T00:37:27+00:00"
     },
     "x": {
       "impressions": 0,
@@ -442,9 +442,9 @@
       "shares": 0,
       "total_interactions": 0,
       "ig_reels_avg_watch_time": 5566,
-      "age_hours": 61,
+      "age_hours": 70,
       "final": false,
-      "fetched_at": "2026-12-01T15:30:11+00:00"
+      "fetched_at": "2026-12-02T00:37:26+00:00"
     },
     "x": {
       "impressions": 0,
@@ -468,9 +468,9 @@
       "shares": 0,
       "total_interactions": 1,
       "ig_reels_avg_watch_time": 2871,
-      "age_hours": 37,
+      "age_hours": 46,
       "final": false,
-      "fetched_at": "2026-12-01T15:30:09+00:00"
+      "fetched_at": "2026-12-02T00:37:25+00:00"
     }
   },
   "2026-12-01": {
@@ -478,15 +478,31 @@
       "permalink": "https://www.instagram.com/reel/DgYzj97uFn5/",
       "likes": 0,
       "comments": 0,
-      "views": 20,
-      "reach": 19,
+      "views": 65,
+      "reach": 56,
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 2758,
-      "age_hours": 14,
+      "ig_reels_avg_watch_time": 4710,
+      "age_hours": 23,
       "final": false,
-      "fetched_at": "2026-12-01T15:30:06+00:00"
+      "fetched_at": "2026-12-02T00:37:21+00:00"
+    }
+  },
+  "2026-12-02": {
+    "ig": {
+      "permalink": "https://www.instagram.com/reel/DgbSC_msmc7/",
+      "likes": 0,
+      "comments": 0,
+      "views": 0,
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 0,
+      "age_hours": 0,
+      "final": false,
+      "fetched_at": "2026-12-02T00:37:20+00:00"
     }
   }
 }
