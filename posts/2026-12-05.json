@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-05",
+  "source_title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+  "source_url": "https://cleanyour.tv",
+  "term": "オープンソース",
+  "labels": {
+    "category": "スマホ・生活",
+    "hook_type": "身近な損得",
+    "mode": "exploit"
+  },
+  "post_text": "スマートテレビの広告を消せる無料ツールが話題。Wi-FiでつなぐだけでPR広告をオフにでき、ルート不要（Android・Google TV対応）。GitHubで4万8千以上の星を集めている。\n\n📝オープンソース…ソフトの設計図を公開する仕組み。無料で配布されるツールが多い。試す前にバックアップを。",
+  "video": {
+    "scenes": [
+      {
+        "kind": "hook",
+        "text": "テレビの広告\n消えるツール\n無料で",
+        "narration": "スマートテレビのPR広告を消せる無料ツールが、世界中で広まっています。"
+      },
+      {
+        "kind": "news",
+        "text": "Wi-Fiでつなぐだけ\nルート不要\n元に戻せる",
+        "narration": "Wi-Fiでテレビに接続して設定を変えるだけ。ルート操作は不要で、元に戻すことも可能です。",
+        "reading": "ワイファイでテレビに接続して設定を変えるだけ。ルート操作は不要で、元に戻すことも可能です。"
+      },
+      {
+        "kind": "news",
+        "text": "GitHubで\n4万8千以上の\n支持を集める",
+        "narration": "GitHubで4万8千以上の支持を獲得。Android TVとGoogle TVに対応。SamsungとLGは除きます。",
+        "reading": "ギットハブで4万8千以上の支持を獲得。Android TVとGoogle TVに対応。SamsungとLGは除きます。"
+      },
+      {
+        "kind": "term",
+        "text": "設計図が\n公開された\nソフトウェア",
+        "narration": "オープンソースとは、ソフトの設計図が公開されている仕組みのこと。誰でも中身を確認でき、無料のツールが多いです。"
+      },
+      {
+        "kind": "tip",
+        "text": "試す前に\nバックアップを\n取っておこう",
+        "narration": "試すのは無料ですが、設定を変える前に必ずバックアップを取っておくと安心です。"
+      },
+      {
+        "kind": "outro",
+        "text": "毎日ひとつ、\nITがわかるようになる",
+        "narration": "毎日ひとつ、ITがわかるようになる。フォローしてね。"
+      }
+    ]
+  }
+}
