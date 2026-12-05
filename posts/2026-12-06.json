@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-06",
+  "source_title": "Pebble's $75 ring puts AI agents at your fingertips",
+  "source_url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+  "term": "スマートリング",
+  "labels": {"category": "スマホ・生活", "hook_type": "意外な数字", "mode": "explore"},
+  "post_text": "75ドルの指輪でAIに音声メモを送れる。Pebbleの「Index 01」はボタンを押した間だけ録音し、リマインダー設定も音声でできる。\n\n📝スマートリング…指にはめる小型のスマートデバイス。スマホを取り出せない場面でも使いやすい。",
+  "video": {
+    "scenes": [
+      {
+        "kind": "hook",
+        "text": "75ドルの指輪で\nAIに音声メモ\n送れる",
+        "narration": "75ドルの指輪で、AIに音声メモが送れる。",
+        "reading": "75ドルの指輪で、エーアイに音声メモが送れる。"
+      },
+      {
+        "kind": "news",
+        "text": "Pebbleの\n指輪型デバイス\n「Index 01」",
+        "narration": "Pebbleから「Index 01」というスマートリングが発売された。",
+        "reading": "Pebbleから「インデックスゼロワン」というスマートリングが発売された。"
+      },
+      {
+        "kind": "news",
+        "text": "ボタンを押した間\nだけ録音\nメモ・リマインダー",
+        "narration": "ボタンを押した間だけ録音し、リマインダー設定も音声でできる。"
+      },
+      {
+        "kind": "term",
+        "text": "指にはめる\n小型の\nスマートデバイス",
+        "narration": "スマートリングは、指にはめる小型のスマートデバイスのこと。スマホと連携して動く。"
+      },
+      {
+        "kind": "tip",
+        "text": "スマホ出せない\n場面でも\n使いやすい",
+        "narration": "スマホを取り出しにくい場面でも、ボタン一つで使えるのが強みだ。"
+      },
+      {
+        "kind": "outro",
+        "text": "毎日ひとつ、\nITがわかるようになる",
+        "narration": "毎日ひとつ、ITがわかるようになる。フォローしてね。"
+      }
+    ]
+  }
+}
