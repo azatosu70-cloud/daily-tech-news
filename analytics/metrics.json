@@ -494,9 +494,9 @@
       "shares": 0,
       "total_interactions": 0,
       "ig_reels_avg_watch_time": 4610,
-      "age_hours": 145,
+      "age_hours": 158,
       "final": false,
-      "fetched_at": "2026-12-07T02:25:55+00:00"
+      "fetched_at": "2026-12-07T15:50:11+00:00"
     },
     "x": {
       "impressions": 0,
@@ -520,9 +520,9 @@
       "shares": 0,
       "total_interactions": 0,
       "ig_reels_avg_watch_time": 4077,
-      "age_hours": 122,
+      "age_hours": 135,
       "final": false,
-      "fetched_at": "2026-12-07T02:25:54+00:00"
+      "fetched_at": "2026-12-07T15:50:10+00:00"
     },
     "x": {
       "impressions": 2,
@@ -546,9 +546,9 @@
       "shares": 0,
       "total_interactions": 0,
       "ig_reels_avg_watch_time": 3394,
-      "age_hours": 95,
+      "age_hours": 109,
       "final": false,
-      "fetched_at": "2026-12-07T02:25:53+00:00"
+      "fetched_at": "2026-12-07T15:50:09+00:00"
     },
     "x": {
       "impressions": 7,
@@ -572,9 +572,9 @@
       "shares": 0,
       "total_interactions": 0,
       "ig_reels_avg_watch_time": 3016,
-      "age_hours": 72,
+      "age_hours": 85,
       "final": false,
-      "fetched_at": "2026-12-07T02:25:52+00:00"
+      "fetched_at": "2026-12-07T15:50:07+00:00"
     },
     "x": {
       "impressions": 20,
@@ -593,14 +593,14 @@
       "likes": 0,
       "comments": 0,
       "views": 108,
-      "reach": 93,
+      "reach": 94,
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 7879,
-      "age_hours": 22,
+      "ig_reels_avg_watch_time": 7883,
+      "age_hours": 36,
       "final": false,
-      "fetched_at": "2026-12-07T02:25:50+00:00"
+      "fetched_at": "2026-12-07T15:50:06+00:00"
     }
   },
   "2026-12-07": {
@@ -608,15 +608,15 @@
       "permalink": "https://www.instagram.com/reel/DgoWdOez2xa/",
       "likes": 0,
       "comments": 0,
-      "views": 0,
-      "reach": 0,
+      "views": 75,
+      "reach": 74,
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 0,
-      "age_hours": 0,
+      "ig_reels_avg_watch_time": 2541,
+      "age_hours": 13,
       "final": false,
-      "fetched_at": "2026-12-07T02:25:49+00:00"
+      "fetched_at": "2026-12-07T15:50:04+00:00"
     }
   }
 }
