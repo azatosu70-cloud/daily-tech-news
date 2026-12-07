@@ -494,9 +494,9 @@
       "shares": 0,
       "total_interactions": 0,
       "ig_reels_avg_watch_time": 4610,
-      "age_hours": 158,
+      "age_hours": 160,
       "final": false,
-      "fetched_at": "2026-12-07T15:50:11+00:00"
+      "fetched_at": "2026-12-07T17:52:06+00:00"
     },
     "x": {
       "impressions": 0,
@@ -520,9 +520,9 @@
       "shares": 0,
       "total_interactions": 0,
       "ig_reels_avg_watch_time": 4077,
-      "age_hours": 135,
+      "age_hours": 137,
       "final": false,
-      "fetched_at": "2026-12-07T15:50:10+00:00"
+      "fetched_at": "2026-12-07T17:52:05+00:00"
     },
     "x": {
       "impressions": 2,
@@ -546,9 +546,9 @@
       "shares": 0,
       "total_interactions": 0,
       "ig_reels_avg_watch_time": 3394,
-      "age_hours": 109,
+      "age_hours": 111,
       "final": false,
-      "fetched_at": "2026-12-07T15:50:09+00:00"
+      "fetched_at": "2026-12-07T17:52:00+00:00"
     },
     "x": {
       "impressions": 7,
@@ -572,9 +572,9 @@
       "shares": 0,
       "total_interactions": 0,
       "ig_reels_avg_watch_time": 3016,
-      "age_hours": 85,
+      "age_hours": 87,
       "final": false,
-      "fetched_at": "2026-12-07T15:50:07+00:00"
+      "fetched_at": "2026-12-07T17:51:58+00:00"
     },
     "x": {
       "impressions": 20,
@@ -598,9 +598,9 @@
       "shares": 0,
       "total_interactions": 0,
       "ig_reels_avg_watch_time": 7883,
-      "age_hours": 36,
+      "age_hours": 38,
       "final": false,
-      "fetched_at": "2026-12-07T15:50:06+00:00"
+      "fetched_at": "2026-12-07T17:51:56+00:00"
     }
   },
   "2026-12-07": {
@@ -608,15 +608,15 @@
       "permalink": "https://www.instagram.com/reel/DgoWdOez2xa/",
       "likes": 0,
       "comments": 0,
-      "views": 75,
-      "reach": 74,
+      "views": 76,
+      "reach": 75,
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 2541,
-      "age_hours": 13,
+      "ig_reels_avg_watch_time": 2517,
+      "age_hours": 15,
       "final": false,
-      "fetched_at": "2026-12-07T15:50:04+00:00"
+      "fetched_at": "2026-12-07T17:51:55+00:00"
     }
   }
 }
