@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-10",
+  "source_title": "「.NET Framework」に“緊急”の脆弱性、Windowsの更新を　OpenAIのAIで発見、対策にもAI活用",
+  "source_url": "https://www.itmedia.co.jp/news/article/2612/09/2000003868/",
+  "term": "脆弱性",
+  "labels": {"category": "セキュリティ", "hook_type": "身近な損得", "mode": "exploit"},
+  "post_text": "Windowsを今すぐ更新してほしい。危険度9.8の脆弱性が見つかり、発見にOpenAIのAIが使われたという珍しい話でもある。\n\n📝脆弱性…ソフトの設計にある「穴」のこと。悪用されるとPCを乗っ取られたり、データを盗まれたりする。Windowsを使っているなら今すぐ更新を。",
+  "video": {
+    "scenes": [
+      {
+        "kind": "hook",
+        "text": "WindowsのPCに\n9.8/10の穴\n今すぐ更新を",
+        "narration": "Windowsに危険度9.8の脆弱性が見つかりました。今すぐ更新プログラムを当てれば防げます。",
+        "reading": "Windowsに危険度9点8の脆弱性が見つかりました。今すぐ更新プログラムを当てれば防げます。"
+      },
+      {
+        "kind": "news",
+        "text": "認証なしで\nPCを遠隔操作\nできる穴",
+        "narration": "Windowsの部品に危険な穴が見つかりました。認証なしでPCを遠隔操作される恐れがある深刻な問題です。"
+      },
+      {
+        "kind": "news",
+        "text": "OpenAIのAIが\n発見したことも\n注目のポイント",
+        "narration": "珍しいのは、OpenAIのAIがこの脆弱性を発見し、パッチ開発にもAIが活用されたことです。",
+        "reading": "珍しいのは、オープンエーアイのAIがこの脆弱性を発見し、パッチ開発にもAIが活用されたことです。"
+      },
+      {
+        "kind": "term",
+        "text": "ソフトの設計に\nある「穴」のこと",
+        "narration": "脆弱性とは、ソフトの設計にある穴のこと。悪用されるとPCを乗っ取られたり、データを盗まれたりします。"
+      },
+      {
+        "kind": "tip",
+        "text": "Windows使いは\n今すぐ更新を",
+        "narration": "Windowsを使っているなら、今すぐ更新プログラムを当てれば防げます。"
+      },
+      {
+        "kind": "outro",
+        "text": "毎日ひとつ、\nITがわかるようになる",
+        "narration": "毎日ひとつ、ITがわかるようになる。フォローしてね。"
+      }
+    ]
+  }
+}
