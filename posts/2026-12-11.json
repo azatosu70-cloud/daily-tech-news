@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-11",
+  "source_title": "Rocket Money promised subscription savings. Now it's paying $27.5M to settle FTC claims",
+  "source_url": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/",
+  "term": "ダークパターン",
+  "labels": {
+    "category": "ネットサービス・SNS",
+    "hook_type": "身近な損得",
+    "mode": "exploit"
+  },
+  "post_text": "サブスクを解約してくれると宣伝するアプリが、自社の解約には最大15画面を要求。節約効果も誇大宣伝だったとして米FTCに訴えられ、約41億円の和解金を払う。\n\n📝ダークパターン…解約を難しくするUI設計のこと。国内でも多い。契約前に解約手順を検索しておくと自衛になる。",
+  "video": {
+    "scenes": [
+      {
+        "kind": "hook",
+        "text": "解約代行アプリが\n自社の解約は\n15画面に設定",
+        "narration": "サブスクを解約してくれると宣伝するアプリが、自社の有料プランの解約には最大15画面もの操作が必要でした。"
+      },
+      {
+        "kind": "news",
+        "text": "米FTCが提訴\n和解金は約41億円",
+        "narration": "節約効果も宣伝より大幅に少なかったとして、米連邦取引委員会が提訴し、約41億円の和解金を払うことになりました。",
+        "reading": "節約効果も宣伝より大幅に少なかったとして、米れんぽうとりひきいいんかいが提訴し、約41億円の和解金を払うことになりました。"
+      },
+      {
+        "kind": "news",
+        "text": "今後は解約を\n簡単にする\n義務が課される",
+        "narration": "和解の条件として、解約手続きの簡素化と節約効果の誇大宣伝禁止が義務付けられます。"
+      },
+      {
+        "kind": "term",
+        "text": "解約をわざと\n難しくする\nUI設計",
+        "narration": "解約をわざと難しくするUI設計のことです。ボタンを隠したり手順を増やしてユーザーを迷わせます。"
+      },
+      {
+        "kind": "tip",
+        "text": "契約前に\n解約方法を\n検索しておこう",
+        "narration": "新しいサービスに申し込む前に、解約方法を検索しておくと自衛になります。"
+      },
+      {
+        "kind": "outro",
+        "text": "毎日ひとつ、\nITがわかるようになる",
+        "narration": "毎日ひとつ、ITがわかるようになる。フォローしてね。"
+      }
+    ]
+  }
+}
