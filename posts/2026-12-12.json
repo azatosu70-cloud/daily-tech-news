@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-12",
+  "source_title": "Threads gets its own version of Instagram's 'Close Friends'",
+  "source_url": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/",
+  "term": "限定公開",
+  "labels": {"category": "ネットサービス・SNS", "hook_type": "身近な損得", "mode": "exploit"},
+  "post_text": "スレッズで「友達限定」投稿が近くできるようになりそう。最大50人のリストをつくって投稿ごとに公開先を選べる仕組みで、日本など一部でテスト中。\n\n📝限定公開…投稿を見せる相手を絞る機能。鍵垢なしで、家族や特定の友達だけに近況を届けられるようになる。",
+  "video": {
+    "scenes": [
+      {
+        "kind": "hook",
+        "text": "スレッズで\n鍵垢いらず\nになるかも",
+        "narration": "スレッズで、わざわざ鍵垢を作らなくても友達限定で投稿できるようになりそうです。"
+      },
+      {
+        "kind": "news",
+        "text": "最大50人の\nリストに\nだけ表示",
+        "narration": "Threads Friendsという機能をテスト中。最大50人の友達リストをつくって、その人だけに見える投稿ができます。",
+        "reading": "スレッズフレンズという機能をテスト中。最大50人の友達リストをつくって、その人だけに見える投稿ができます。"
+      },
+      {
+        "kind": "news",
+        "text": "日本など\n一部地域で\nテスト開始",
+        "narration": "現在はアイルランド、イタリア、日本など一部の地域でテストが行われています。"
+      },
+      {
+        "kind": "term",
+        "text": "特定の人だけに\n届ける投稿",
+        "narration": "限定公開とは、全員に公開せず特定の人だけに投稿を見せる仕組みのこと。鍵垢とは違い、1投稿ごとに設定できます。"
+      },
+      {
+        "kind": "tip",
+        "text": "家族・仕事仲間\nへの近況は\n別アカ不要に",
+        "narration": "家族や特定の友達だけに送りたい写真や近況は、今後アカウントを分けなくても届けられるようになります。"
+      },
+      {
+        "kind": "outro",
+        "text": "毎日ひとつ、\nITがわかるようになる",
+        "narration": "毎日ひとつ、ITがわかるようになる。フォローしてね。"
+      }
+    ]
+  }
+}
