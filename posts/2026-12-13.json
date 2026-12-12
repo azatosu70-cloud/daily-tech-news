@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-13",
+  "source_title": "OpenAI、「GPT-6.3 Astra」リリース　動画・音声を直接理解、同料金で6.2の約3倍使える",
+  "source_url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
+  "term": "マルチモーダルAI",
+  "labels": {"category": "ネットサービス・SNS", "hook_type": "身近な損得", "mode": "exploit"},
+  "post_text": "ChatGPTの有料プランが今日から、同じ料金で前の3倍使えるようになった。OpenAIが新モデル「GPT-6.3 Astra」を公開したことによる変更で、設定は不要。\n\n📝マルチモーダルAI…文字だけでなく、動画や音声も理解できるAIのこと。ChatGPT Plusを使っている人は、今日から恩恵を受けられる。",
+  "video": {
+    "scenes": [
+      {
+        "kind": "hook",
+        "text": "ChatGPTの料金\nそのままで\n3倍使える",
+        "narration": "ChatGPTの有料プラン、同じ料金で前より約3倍使えるようになりました。",
+        "reading": "ChatGPTの有料プラン、同じ料金で前より約3倍使えるようになりました。"
+      },
+      {
+        "kind": "news",
+        "text": "OpenAI、新モデル\n「Astra」公開",
+        "narration": "OpenAIが新モデルGPT-6.3 Astraを公開しました。",
+        "reading": "オープンエーアイが新モデルジーピーティー6.3アストラを公開しました。"
+      },
+      {
+        "kind": "term",
+        "text": "文字も\n動画も\n音声も理解",
+        "narration": "マルチモーダルAIとは、テキスト・動画・音声を直接理解できるAIです。",
+        "reading": "マルチモーダルエーアイとは、テキスト・動画・音声を直接理解できるエーアイです。"
+      },
+      {
+        "kind": "tip",
+        "text": "有料プランの\n人はすでに\n使える",
+        "narration": "ChatGPT Plusを使っている人は、今日から設定不要で恩恵を受けられます。",
+        "reading": "ChatGPT Plusを使っている人は、今日から設定不要で恩恵を受けられます。"
+      },
+      {
+        "kind": "outro",
+        "text": "毎日ひとつ、\nITがわかるようになる",
+        "narration": "毎日ひとつ、ITがわかるようになる。フォローしてね。"
+      }
+    ]
+  }
+}
