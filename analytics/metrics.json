@@ -598,9 +598,9 @@
       "shares": 0,
       "total_interactions": 0,
       "ig_reels_avg_watch_time": 7883,
-      "age_hours": 156,
+      "age_hours": 166,
       "final": false,
-      "fetched_at": "2026-12-12T16:09:19+00:00"
+      "fetched_at": "2026-12-13T02:21:46+00:00"
     },
     "x": {
       "impressions": 32,
@@ -624,9 +624,9 @@
       "shares": 0,
       "total_interactions": 0,
       "ig_reels_avg_watch_time": 3052,
-      "age_hours": 134,
+      "age_hours": 144,
       "final": false,
-      "fetched_at": "2026-12-12T16:09:17+00:00"
+      "fetched_at": "2026-12-13T02:21:45+00:00"
     },
     "x": {
       "impressions": 2,
@@ -650,9 +650,9 @@
       "shares": 0,
       "total_interactions": 0,
       "ig_reels_avg_watch_time": 1370,
-      "age_hours": 105,
+      "age_hours": 115,
       "final": false,
-      "fetched_at": "2026-12-12T16:09:16+00:00"
+      "fetched_at": "2026-12-13T02:21:42+00:00"
     },
     "x": {
       "impressions": 3,
@@ -676,9 +676,9 @@
       "shares": 0,
       "total_interactions": 0,
       "ig_reels_avg_watch_time": 3686,
-      "age_hours": 86,
+      "age_hours": 96,
       "final": false,
-      "fetched_at": "2026-12-12T16:09:15+00:00"
+      "fetched_at": "2026-12-13T02:21:40+00:00"
     },
     "x": {
       "impressions": 17,
@@ -689,6 +689,22 @@
       "quotes": 0,
       "age_hours": 86,
       "fetched_at": "2026-12-12T16:09:11+00:00"
+    }
+  },
+  "2026-12-13": {
+    "ig": {
+      "permalink": "https://www.instagram.com/reel/Dg3yv5ts-RC/",
+      "likes": 0,
+      "comments": 0,
+      "views": 0,
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 0,
+      "age_hours": 0,
+      "final": false,
+      "fetched_at": "2026-12-13T02:21:38+00:00"
     }
   }
 }
