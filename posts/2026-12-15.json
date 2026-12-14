@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-15",
+  "source_title": "OpenAI、ChatGPTの「Chat」と「Work」を統合　タブ切り替え不要に、利用枠も変更",
+  "source_url": "https://www.itmedia.co.jp/news/article/2612/15/2000004027/",
+  "term": "AIエージェント",
+  "labels": {"category": "ネットサービス・SNS", "hook_type": "身近な損得", "mode": "exploit"},
+  "post_text": "OpenAIが、ChatGPTの「Chat」と「Work」の2タブを統合した。1つの会話で日常の質問も複雑な作業も使え、テキスト対話は利用上限を超えても無制限で続けられる。\n\n📝 AIエージェント…アプリをまたいで複数の作業を代わりにこなすAI。まとまったので、使い始めるなら今がちょうどいい。",
+  "video": {
+    "scenes": [
+      {
+        "kind": "hook",
+        "text": "ChatGPT\n制限超えても\nテキストは無制限",
+        "narration": "ChatGPTを有料で使っている人に、ちょっと朗報。"
+      },
+      {
+        "kind": "news",
+        "text": "AIと普通の\nやり取りが\nひとつの画面に",
+        "narration": "ChatとWorkの2タブが統合され、ひとつの会話でどちらも使えます。"
+      },
+      {
+        "kind": "news",
+        "text": "コーディングAIと\n利用枠が\n共通化された",
+        "narration": "有料プランではChatGPTとCodexの枠が一本化。テキスト対話は上限後も無制限です。",
+        "reading": "コーディングエーアイとりようわくがきょうつうかされた"
+      },
+      {
+        "kind": "term",
+        "text": "指示するだけで\n複数の作業を\n代わりにこなすAI",
+        "narration": "AIエージェントとは、複数のアプリをまたいで作業をこなしてくれるAI。"
+      },
+      {
+        "kind": "tip",
+        "text": "タブ切り替えが\nなくなったので\n試してみて",
+        "narration": "操作が一画面になりました。これを機に使ってみるのもあり。"
+      },
+      {
+        "kind": "outro",
+        "text": "毎日ひとつ、\nITがわかるようになる",
+        "narration": "毎日ひとつ、ITがわかるようになる。フォローしてね。"
+      }
+    ]
+  }
+}
