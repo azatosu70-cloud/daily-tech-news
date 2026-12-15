@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-16",
+  "source_title": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
+  "source_url": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
+  "term": "バリュエーション",
+  "labels": {"category": "お金・ビジネス", "hook_type": "意外な数字", "mode": "explore"},
+  "post_text": "2010年創業のStripeの企業価値が約24兆円と評価された。まだ上場してないのに、大手VCが専用ファンドを設立するほどの存在感だ。\n\n📝バリュエーション…「この会社は今いくら？」を表す企業価値の推定額。上場前でも投資のたびに値がつく。Stripeの評価額は2011年から15年で約8000倍以上に。",
+  "video": {
+    "scenes": [
+      {
+        "kind": "hook",
+        "text": "15年で\n評価額が\n8000倍以上に",
+        "narration": "2010年創業のStripe、企業価値が今や約24兆円。2011年から約8000倍以上に増えた。",
+        "reading": "2010年創業のストライプ、企業価値が今や約24兆円。2011年から約8000倍以上に増えた。"
+      },
+      {
+        "kind": "news",
+        "text": "未上場のまま\n専用ファンドが\n設立された",
+        "narration": "大手VCのSequoiaがStripe専用ファンドを設立。評価額は1590億ドル、約24兆円です。",
+        "reading": "大手ブイシーのシーコイアがストライプ専用ファンドを設立。評価額は1590億ドル、約24兆円です。"
+      },
+      {
+        "kind": "term",
+        "text": "会社の今の\n値段は？",
+        "narration": "バリュエーションとは企業価値の推定額のこと。上場前でも投資のたびに値がつきます。"
+      },
+      {
+        "kind": "tip",
+        "text": "決済の裏側に\nある企業",
+        "narration": "ネットショップやアプリの支払い画面の裏に、Stripeの決済インフラが使われていることが多いです。",
+        "reading": "ネットショップやアプリの支払い画面の裏に、ストライプの決済インフラが使われていることが多いです。"
+      },
+      {
+        "kind": "outro",
+        "text": "毎日ひとつ、\nITがわかるようになる",
+        "narration": "毎日ひとつ、ITがわかるようになる。フォローしてね。"
+      }
+    ]
+  }
+}
