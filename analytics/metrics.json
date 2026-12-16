@@ -676,9 +676,9 @@
       "shares": 0,
       "total_interactions": 0,
       "ig_reels_avg_watch_time": 3686,
-      "age_hours": 168,
-      "final": false,
-      "fetched_at": "2026-12-16T02:15:43+00:00"
+      "age_hours": 182,
+      "final": true,
+      "fetched_at": "2026-12-16T16:08:50+00:00"
     },
     "x": {
       "impressions": 17,
@@ -702,9 +702,9 @@
       "shares": 0,
       "total_interactions": 0,
       "ig_reels_avg_watch_time": 2834,
-      "age_hours": 72,
+      "age_hours": 86,
       "final": false,
-      "fetched_at": "2026-12-16T02:15:41+00:00"
+      "fetched_at": "2026-12-16T16:08:49+00:00"
     },
     "x": {
       "impressions": 15,
@@ -728,9 +728,19 @@
       "shares": 0,
       "total_interactions": 3,
       "ig_reels_avg_watch_time": 4610,
-      "age_hours": 48,
+      "age_hours": 62,
       "final": false,
-      "fetched_at": "2026-12-16T02:15:40+00:00"
+      "fetched_at": "2026-12-16T16:08:47+00:00"
+    },
+    "x": {
+      "impressions": 63,
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "bookmarks": 0,
+      "quotes": 0,
+      "age_hours": 62,
+      "fetched_at": "2026-12-16T16:08:38+00:00"
     }
   },
   "2026-12-15": {
@@ -744,9 +754,9 @@
       "shares": 0,
       "total_interactions": 0,
       "ig_reels_avg_watch_time": 3483,
-      "age_hours": 27,
+      "age_hours": 41,
       "final": false,
-      "fetched_at": "2026-12-16T02:15:38+00:00"
+      "fetched_at": "2026-12-16T16:08:46+00:00"
     }
   },
   "2026-12-16": {
@@ -754,15 +764,15 @@
       "permalink": "https://www.instagram.com/reel/Dg_gGELpgNc/",
       "likes": 0,
       "comments": 0,
-      "views": 0,
-      "reach": 0,
+      "views": 57,
+      "reach": 51,
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 0,
-      "age_hours": 0,
+      "ig_reels_avg_watch_time": 2298,
+      "age_hours": 14,
       "final": false,
-      "fetched_at": "2026-12-16T02:15:37+00:00"
+      "fetched_at": "2026-12-16T16:08:43+00:00"
     }
   }
 }
