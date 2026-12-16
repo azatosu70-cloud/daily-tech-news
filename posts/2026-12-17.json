@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-17",
+  "source_title": "週明けに出勤したら、CI の LLM 料金が 15 万円になっていた",
+  "source_url": "https://zenn.dev/timetree/articles/ci-llm-cost-weekend-loop",
+  "term": "LLM",
+  "labels": {"category": "AI", "hook_type": "意外な数字", "mode": "explore"},
+  "post_text": "週末中にCIのAI料金が15万円に。自動化ツールのループでAIが16万5千回呼ばれたのが原因。コスト上限なしの自動化は怖い。\n\n📝LLM…ChatGPTのような会話AIの頭脳部分。使った回数に応じた料金がかかるので、予算の上限設定を忘れずに。",
+  "video": {
+    "scenes": [
+      {
+        "kind": "hook",
+        "text": "週末中に\nAI料金が\n15万円に",
+        "narration": "週末中にCIのAI料金が15万円になっていた開発者のブログが話題に。",
+        "reading": "週末中にシーアイのAI料金が15万円になっていた開発者のブログが話題に。"
+      },
+      {
+        "kind": "news",
+        "text": "自動化ツールが\nループして\nAIを16万回呼出",
+        "narration": "自動テストツールと依存関係更新ツールが互いに上書きしてループし、週末中にAIが16万5千回呼ばれた。",
+        "reading": "自動テストツールと依存関係更新ツールが互いに上書きしてループし、週末中にエーアイが16万5千回呼ばれた。"
+      },
+      {
+        "kind": "term",
+        "text": "ChatGPTの\n会話を支える\n頭脳部分",
+        "narration": "LLMはChatGPTのような会話AIの核心部分。使った回数に応じた料金がかかる仕組み。",
+        "reading": "エルエルエムはChatGPTのような会話エーアイの核心部分。使った回数に応じた料金がかかる仕組み。"
+      },
+      {
+        "kind": "tip",
+        "text": "コスト上限の\n設定を忘れずに",
+        "narration": "便利なAI自動化でも予算の上限を設定しておかないと、想定外の請求が来ることがある。"
+      },
+      {
+        "kind": "outro",
+        "text": "毎日ひとつ、\nITがわかるようになる",
+        "narration": "毎日ひとつ、ITがわかるようになる。フォローしてね。"
+      }
+    ]
+  }
+}
