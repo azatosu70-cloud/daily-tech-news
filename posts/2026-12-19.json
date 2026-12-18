@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-19",
+  "source_title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+  "source_url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+  "term": "AI要約",
+  "labels": {
+    "category": "ネットサービス・SNS",
+    "hook_type": "身近な損得",
+    "mode": "exploit"
+  },
+  "post_text": "検索結果の一番上に出るAIの要約を消せる、無料の拡張機能が公開された。作ったのは電子フロンティア財団（EFF）で、GoogleとBingに対応している。\n\n📝AI要約…検索結果の上に出る、AIが書いた短いまとめ。リンクだけ見たい人は試してみてもいい。",
+  "video": {
+    "scenes": [
+      {
+        "kind": "hook",
+        "text": "検索のAI要約、\n無料で消せる",
+        "narration": "検索結果のAI要約、無料で消せる拡張機能が出ました。"
+      },
+      {
+        "kind": "news",
+        "text": "EFFが公開\nJust the Links",
+        "narration": "電子フロンティア財団が、Just the Linksという拡張機能を公開しました。",
+        "reading": "電子フロンティア財団が、ジャスト・ザ・リンクスという拡張機能を公開しました。"
+      },
+      {
+        "kind": "news",
+        "text": "GoogleとBing\n両方に対応",
+        "narration": "GoogleとBingの、AI要約を消せます。無料です。"
+      },
+      {
+        "kind": "term",
+        "text": "検索結果の上の\nAIのまとめ",
+        "narration": "AI要約は、検索結果の上に出る、AIが書いた短いまとめのことです。"
+      },
+      {
+        "kind": "tip",
+        "text": "リンクだけ見たい人は\n試してみて",
+        "narration": "リンクだけ見たい人は、試してみてもいいかもしれません。"
+      },
+      {
+        "kind": "outro",
+        "text": "毎日ひとつ、\nITがわかるようになる",
+        "narration": "毎日ひとつ、ITがわかるようになる。フォローしてね。"
+      }
+    ]
+  }
+}
