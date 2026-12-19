@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-20",
+  "source_title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+  "source_url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+  "term": "個人データ価格",
+  "labels": {
+    "category": "お金・ビジネス",
+    "hook_type": "身近な損得",
+    "mode": "exploit"
+  },
+  "post_text": "あなたの個人データで、同じ商品の値段が変わる。そんな売り方を禁じる条例が、ニューヨーク市で12月12日に可決。施行は2027年12月の見込み。\n\n📝個人データ価格…買う人の情報を見て値段を変える売り方。ネットで買うときは、別の端末でも見比べてみて。",
+  "video": {
+    "scenes": [
+      {
+        "kind": "hook",
+        "text": "あなたの個人データで\n値段が変わる？",
+        "narration": "あなたの個人データで、同じ商品の値段が変わるかもしれません。"
+      },
+      {
+        "kind": "news",
+        "text": "NY市が\n禁止する条例",
+        "narration": "ニューヨーク市は12月12日、そうした売り方を禁じる条例を可決しました。"
+      },
+      {
+        "kind": "news",
+        "text": "施行は\n2027年12月",
+        "narration": "州の禁止法案が拒否される見通しで、市の条例は修正なしで2027年12月に施行される見込みです。",
+        "reading": "州の禁止法案が拒否される見通しで、市の条例は修正なしで、2027年12月に施行される見込みです。"
+      },
+      {
+        "kind": "term",
+        "text": "買う人の情報で\n値段を変える",
+        "narration": "個人データ価格とは、買う人の情報を見て値段を変える売り方のことです。"
+      },
+      {
+        "kind": "tip",
+        "text": "別の端末でも\n見比べてみよう",
+        "narration": "ネットで買うときは、別の端末でも値段を見比べると、違いに気づけるかも。"
+      },
+      {
+        "kind": "outro",
+        "text": "毎日ひとつ、\nITがわかるようになる",
+        "narration": "毎日ひとつ、ITがわかるようになる。フォローしてね。"
+      }
+    ]
+  }
+}
