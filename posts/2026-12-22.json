@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-22",
+  "source_title": "Slate Auto starts production of its low-cost analog EV pickup truck",
+  "source_url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
+  "term": "EV",
+  "labels": {
+    "category": "科学・宇宙・エネルギー",
+    "hook_type": "意外な組み合わせ",
+    "mode": "exploit"
+  },
+  "post_text": "電気自動車なのに、パワーウィンドウも中央の画面もない。そんなアナログなEVピックアップをSlate Autoが生産開始。2人乗りで約2万5千ドルから。\n\n📝EV…ガソリンの代わりに電気で走る車。装備を減らして安くする発想。車選びでは、本当に使う機能を考えてみて。",
+  "video": {
+    "scenes": [
+      {
+        "kind": "hook",
+        "text": "パワーウィンドウも\n画面もないEV",
+        "narration": "電気自動車なのに、パワーウィンドウも中央の画面もない車が登場。"
+      },
+      {
+        "kind": "news",
+        "text": "Slate Autoが\n生産を開始",
+        "narration": "アメリカのSlate Autoが、低価格なピックアップトラックの生産を始めました。",
+        "reading": "アメリカのスレートオートが、低価格なピックアップトラックの生産を始めました。"
+      },
+      {
+        "kind": "news",
+        "text": "2人乗りで\n約2万5千ドルから",
+        "narration": "価格は2人乗りで2万4950ドルから。部品は約800点と少なめです。"
+      },
+      {
+        "kind": "term",
+        "text": "ガソリンでなく\n電気で走る車",
+        "narration": "EVは、ガソリンの代わりに電気で走る車のことです。",
+        "reading": "イーブイは、ガソリンの代わりに電気で走る車のことです。"
+      },
+      {
+        "kind": "tip",
+        "text": "本当に使う機能は\nどれだろう",
+        "narration": "車を選ぶとき、本当に使う機能はどれか考えてみましょう。"
+      },
+      {
+        "kind": "outro",
+        "text": "毎日ひとつ、\nITがわかるようになる",
+        "narration": "毎日ひとつ、ITがわかるようになる。フォローしてね。"
+      }
+    ]
+  }
+}
