@@ -806,9 +806,9 @@
       "shares": 0,
       "total_interactions": 0,
       "ig_reels_avg_watch_time": 3954,
-      "age_hours": 142,
+      "age_hours": 152,
       "final": false,
-      "fetched_at": "2026-12-24T02:23:28+00:00"
+      "fetched_at": "2026-12-24T12:06:36+00:00"
     },
     "x": {
       "impressions": 3,
@@ -832,9 +832,9 @@
       "shares": 0,
       "total_interactions": 0,
       "ig_reels_avg_watch_time": 1204,
-      "age_hours": 108,
+      "age_hours": 118,
       "final": false,
-      "fetched_at": "2026-12-24T02:23:26+00:00"
+      "fetched_at": "2026-12-24T12:06:34+00:00"
     },
     "x": {
       "impressions": 0,
@@ -858,9 +858,9 @@
       "shares": 0,
       "total_interactions": 0,
       "ig_reels_avg_watch_time": 2729,
-      "age_hours": 85,
+      "age_hours": 94,
       "final": false,
-      "fetched_at": "2026-12-24T02:23:25+00:00"
+      "fetched_at": "2026-12-24T12:06:33+00:00"
     },
     "x": {
       "impressions": 0,
@@ -884,9 +884,9 @@
       "shares": 0,
       "total_interactions": 0,
       "ig_reels_avg_watch_time": 3009,
-      "age_hours": 73,
+      "age_hours": 83,
       "final": false,
-      "fetched_at": "2026-12-24T02:23:24+00:00"
+      "fetched_at": "2026-12-24T12:06:32+00:00"
     },
     "x": {
       "impressions": 14,
@@ -910,9 +910,9 @@
       "shares": 0,
       "total_interactions": 0,
       "ig_reels_avg_watch_time": 4585,
-      "age_hours": 50,
+      "age_hours": 60,
       "final": false,
-      "fetched_at": "2026-12-24T02:23:22+00:00"
+      "fetched_at": "2026-12-24T12:06:31+00:00"
     },
     "x": {
       "impressions": 4,
@@ -930,15 +930,15 @@
       "permalink": "https://www.instagram.com/reel/DhUHhLLBt1D/",
       "likes": 0,
       "comments": 0,
-      "views": 0,
-      "reach": 0,
+      "views": 82,
+      "reach": 75,
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 0,
-      "age_hours": 0,
+      "ig_reels_avg_watch_time": 3964,
+      "age_hours": 10,
       "final": false,
-      "fetched_at": "2026-12-24T02:23:21+00:00"
+      "fetched_at": "2026-12-24T12:06:30+00:00"
     }
   }
 }
