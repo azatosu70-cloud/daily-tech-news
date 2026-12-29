@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-30",
+  "source_title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+  "source_url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+  "term": "QRコード",
+  "labels": {
+    "category": "その他",
+    "hook_type": "意外な組み合わせ",
+    "mode": "exploit"
+  },
+  "post_text": "QRコードの開発者が、囲碁から着想を得たという記事が話題に。印刷物を約6,000ページ調べ、ほとんど出てこない白黒の幅の比率を見つけて、読み取りの目印にしたそう。\n\n📝QRコード…白黒の小さな四角の模様で、URLなどの情報を読み取らせる仕組み。スマホは角の目印を探して読んでいる。",
+  "video": {
+    "scenes": [
+      {
+        "kind": "hook",
+        "text": "QRコードの発想は\n囲碁だった",
+        "narration": "QRコードの発想のもとは、囲碁だったそうです。"
+      },
+      {
+        "kind": "news",
+        "text": "開発者は\nデンソーの原さん",
+        "narration": "開発したのは、デンソーの技術者の原昌宏さんです。"
+      },
+      {
+        "kind": "news",
+        "text": "約6000ページを\n3か月かけて調査",
+        "narration": "印刷物を約6000ページ調べて、ほとんど出てこない白黒の比率を探しました。"
+      },
+      {
+        "kind": "term",
+        "text": "白黒の模様で\n情報を読み取る",
+        "narration": "QRコードは、白黒の小さな四角で情報を読み取らせる仕組みです。"
+      },
+      {
+        "kind": "tip",
+        "text": "スマホは角の\n目印を探してる",
+        "narration": "スマホは、この独特な比率の目印を探して、位置を見つけています。"
+      },
+      {
+        "kind": "outro",
+        "text": "毎日ひとつ、\nITがわかるようになる",
+        "narration": "毎日ひとつ、ITがわかるようになる。フォローしてね。"
+      }
+    ]
+  }
+}
