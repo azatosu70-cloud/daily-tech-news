@@ -962,9 +962,9 @@
       "shares": 0,
       "total_interactions": 1,
       "ig_reels_avg_watch_time": 6153,
-      "age_hours": 151,
+      "age_hours": 152,
       "final": false,
-      "fetched_at": "2027-01-02T06:12:20+00:00"
+      "fetched_at": "2027-01-02T07:32:40+00:00"
     },
     "x": {
       "impressions": 2,
@@ -988,9 +988,9 @@
       "shares": 0,
       "total_interactions": 0,
       "ig_reels_avg_watch_time": 4580,
-      "age_hours": 125,
+      "age_hours": 126,
       "final": false,
-      "fetched_at": "2027-01-02T06:12:19+00:00"
+      "fetched_at": "2027-01-02T07:32:39+00:00"
     },
     "x": {
       "impressions": 5,
@@ -1014,9 +1014,9 @@
       "shares": 0,
       "total_interactions": 0,
       "ig_reels_avg_watch_time": 2816,
-      "age_hours": 100,
+      "age_hours": 102,
       "final": false,
-      "fetched_at": "2027-01-02T06:12:18+00:00"
+      "fetched_at": "2027-01-02T07:32:38+00:00"
     },
     "x": {
       "impressions": 8,
@@ -1040,9 +1040,9 @@
       "shares": 0,
       "total_interactions": 2,
       "ig_reels_avg_watch_time": 1738,
-      "age_hours": 76,
+      "age_hours": 78,
       "final": false,
-      "fetched_at": "2027-01-02T06:12:16+00:00"
+      "fetched_at": "2027-01-02T07:32:36+00:00"
     },
     "x": {
       "impressions": 2,
@@ -1066,9 +1066,9 @@
       "shares": 0,
       "total_interactions": 1,
       "ig_reels_avg_watch_time": 4679,
-      "age_hours": 52,
+      "age_hours": 53,
       "final": false,
-      "fetched_at": "2027-01-02T06:12:15+00:00"
+      "fetched_at": "2027-01-02T07:32:35+00:00"
     },
     "x": {
       "impressions": 9,
@@ -1092,9 +1092,9 @@
       "shares": 0,
       "total_interactions": 0,
       "ig_reels_avg_watch_time": 3904,
-      "age_hours": 31,
+      "age_hours": 32,
       "final": false,
-      "fetched_at": "2027-01-02T06:12:14+00:00"
+      "fetched_at": "2027-01-02T07:32:33+00:00"
     }
   },
   "2027-01-02": {
@@ -1102,15 +1102,15 @@
       "permalink": "https://www.instagram.com/reel/DhrP7TeADKV/",
       "likes": 0,
       "comments": 0,
-      "views": 156,
-      "reach": 144,
+      "views": 157,
+      "reach": 145,
       "saved": 0,
       "shares": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 5672,
-      "age_hours": 4,
+      "ig_reels_avg_watch_time": 5642,
+      "age_hours": 6,
       "final": false,
-      "fetched_at": "2027-01-02T06:12:13+00:00"
+      "fetched_at": "2027-01-02T07:32:32+00:00"
     }
   }
 }
